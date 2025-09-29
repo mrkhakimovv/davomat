@@ -1,0 +1,2 @@
+# davomat
+davomat oluvchi tizim
